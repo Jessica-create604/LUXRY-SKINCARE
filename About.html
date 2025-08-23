@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="Css/About.css">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<title>About & Services</title>
+
+ <header>
+  <a class="logo" href="#product">Shop</a>
+
+  <div class="menu-toggle" id="menuToggle">&#9776;</div>
+
+  <nav class="nav-links" id="navMenu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="About.html">Service</a></li>
+     <li class="has-dropdown">
+  <a href="#Product" class="dropdown-toggle">Products</a>
+  <ul class="dropdown">
+    <li><a href="cleansers.html">Skincare</a></li>
+    <li><a href="#">Haircare</a></li>
+    <li><a href="#">Fragrance</a></li>
+    <li><a href="#">consultation</a></li>
+  </ul>
+</li>
+<li class="has-dropdown">
+  <a href="#" class="dropdown-toggle">Location</a>
+  <ul class="dropdown">
+    <li><a href="#">Carlifornia</a></li>
+    <li><a href="#">Texas</a></li>
+    <li><a href="#">Florida</a></li>
+    <li><a href="#">NewYork</a></li>
+    <li><a href="#">Illinois</a></li>
+  </ul>
+</li>
+    </ul>
+  </nav>
+  <a class="Cta" href="#product">Shop</a>
+</header>
+
+
+<div class="container">
+    <!-- About Section -->
+    <div class="about">
+        <div class="about-img"></div>
+        <div class="about-text">
+            <h2>About Us</h2>
+            <p>
+                Welcome to our brand! We specialize in premium self-care products designed to enhance your natural beauty and confidence.
+            </p>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <div class="services">
+        <h2>Our Services</h2>
+
+        <div class="service" onclick="toggleService(this)">
+            Skincare
+            <div class="service-description">
+                We offer nourishing and hydrating skincare solutions for all skin types.
+            </div>
+        </div>
+
+        <div class="service" onclick="toggleService(this)">
+            HairCare
+            <div class="service-description">
+                Our haircare line strengthens, repairs, and adds shine to your locks.
+            </div>
+        </div>
+
+        <div class="service" onclick="toggleService(this)">
+            Fragrance
+            <div class="service-description">
+                Explore our elegant fragrances to match every mood and occasion.
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function toggleService(element) {
+    const desc = element.querySelector(".service-description");
+    desc.style.display = desc.style.display === "block" ? "none" : "block";
+}
+</script>
+<script src="Script/index.js"></script>

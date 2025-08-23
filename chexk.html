@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart</title>
+  <link rel="stylesheet" href="Css/cart.css">
+  
+</head>
+<body>
+
+  <h2>Your Cart</h2>
+  <div id="cart-list"></div>
+  <p><strong>Total:</strong> ₦<span id="cart-total">0</span></p>
+  <button onclick="window.location.href='checkout.html'">Checkout</button>
+
+  <script>
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    const cartList = document.getElementById("cart-list");
+    const cartTotal = document.getElementById("cart-total");
+
+    function updateCartPage() {
+      cartList.innerHTML = "";
+      let total = 0;
+      cart.forEach((item, index) => {
+        total += item.price;
+        cartList.innerHTML += `
+          <div>
+            ${item.name} - ₦${item.price.toLocaleString()}
+            <button onclick="removeFromCart(${index})">Remove</button>
+          </div>`;
+      });
+      cartTotal.innerText = total.toLocaleString();
+    }
+
+    function removeFromCart(index) {
+      cart.splice(index, 1);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      updateCartPage();
+    }
+
+    updateCartPage();
+  </script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+body {
+      font-family: "Montserrat", sans-serif;
+      background: #f8f9fa;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2, h3 {
+      text-align: center;
+      color: #222;
+      margin-bottom: 20px;
+    }
+
+    #checkout-list div {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    .total {
+      font-size: 18px;
+      font-weight: bold;
+      text-align: right;
+      margin-top: 15px;
+      color: #111;
+    }
+
+    .payment-section {
+      margin-top: 25px;
+      padding: 20px;
+      background: #f1f1f1;
+      border-radius: 10px;
+    }
+
+    .payment-section p {
+      margin: 6px 0;
+      font-size: 15px;
+    }
+
+    #account-number {
+      font-weight: bold;
+      color: #2878a7;
+    }
+
+    button {
+      font-family:"Montserrat", sans-serif;
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background: #28a745;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      margin-top: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background:  #28a7466b;
+    }
+    /* Mobile Optimization */
+@media (max-width: 600px) {
+  body {
+    font-size: 18px; /* increase base text */
+  }
+
+  h2, h3 {
+    font-size: 26px; /* bigger section titles */
+  }
+
+  #checkout-list div {
+    font-size: 18px; /* product list items larger */
+  }
+
+  p {
+    font-size: 17px; /* normal paragraphs larger */
+  }
+
+  .total {
+    font-size: 20px; /* make total amount stand out */
+  }
+
+  button {
+    font-size: 18px; /* larger buttons */
+    padding: 14px; /* taller button for touch screens */
+  }
+}

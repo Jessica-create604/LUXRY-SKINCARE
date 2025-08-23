@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Css/style.css">
+  <!----Font-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <title>Shop</title>
+</head>
+
+<body>
+  <header>
+    <a class="logo" href="#product">Shop</a>
+    <div class="menu-toggle" id="menuToggle">&#9776;</div>
+    
+    <nav class="nav-links" id="navMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="About.html">Service</a></li>
+        
+        <li class="has-dropdown">
+          <a href="#Product" class="dropdown-toggle">Products</a>
+          <ul class="dropdown">
+            <li><a href="#product">Skincare</a></li>
+            <li><a href="#">Haircare</a></li>
+            <li><a href="#">Fragrance</a></li>
+            <li><a href="#">Consultation</a></li>
+          </ul>
+        </li>
+
+        <li class="has-dropdown">
+          <a href="#" class="dropdown-toggle">Skin Type</a>
+          <ul class="dropdown">
+            <li><a href="LightAndFairSkin.html">Light/Fair Skin</a></li>
+            <li><a href="TanCaramel.html">Tan/Caramel Skin</a></li>
+            <li><a href="EbonyDarkSkin.html">Ebony/Dark Skin</a></li>
+            <li><a href="DeepBrown.html">Brown/Deep Brown Skin</a></li>
+            <li><a href="#">How to Apply Skincare</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <a class="Cta" href="Cart.html">
+      <i class="fa-solid fa-cart-shopping"></i> My Cart
+    </a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to Skincare Luxury</h1>
+      <p>Glow like you were born for it</p>
+      <a href="#product" class="cta-btn">Shop Now</a>
+    </div>
+
+    <div class="hero-image-container">
+      <img src="Css/Images/Heroimage.jpg" alt="Hero" class="hero-img" />
+      
+      <!-- Floating Icons -->
+      <img src="Css/Images/handbag.png" class="floating-icon icon1" />
+      <img src="Css/Images/serum_9909396.png" class="floating-icon icon2" />
+      <img src="Css/Images/shopping-cart_12317487.png" class="floating-icon icon3" />
+      <img src="Css/Images/handbag.png" class="floating-icon icon4" />
+
+      <!-- Arrows -->
+      <img src="Css/Images/Arrow1.png" class="arrow arrow1" />
+      <img src="Css/Images/Arrow1.png" class="arrow arrow2" />
+      <img src="Css/Images/Arrow1.png" class="arrow arrow3" />
+      <img src="Css/Images/Arrow1.png" class="arrow arrow4" />
+    </div>
+  </section>
+
+  <!-- Floating Call Button -->
+  <a href="tel:+2348000000000" class="call-button">
+    📞 Call for personal skin consultation
+  </a>
+
+  <!-- Categories -->
+  <section class="category-section">
+    <div class="text-center">
+      <h2>Shop</h2>
+      <p class="subheading1">Categories</p>
+      <h3 class="fade-in-left">Skin Tones</h3>
+    </div>
+
+    <div class="card-container fade-in-left">
+      <a href="LightAndFairSkin.html">
+        <div class="category-card bounce">
+          <span class="label">Fair / Light</span>
+          <div class="image-placeholder">Image</div>
+        </div>
+      </a>
+
+      <a href="TanCaramel.html">
+        <div class="category-card bounce">
+          <span class="label">Tan / Caramel</span>
+          <div class="image-placeholder">Image</div>
+        </div>
+      </a>
+
+      <a href="DeepBrown.html">
+        <div class="category-card bounce">
+          <span class="label">Brown / Deep Brown</span>
+          <div class="image-placeholder">Image</div>
+        </div>
+      </a>
+
+      <a href="EbonyDarkSkin.html">
+        <div class="category-card bounce">
+          <span class="label">Dark / Ebony</span>
+          <div class="image-placeholder">Image</div>
+        </div>
+      </a>
+
+      <a href="#">
+        <div class="category-card bounce">
+          <span class="label">Tips</span>
+          <div class="image-placeholder">Image</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Skin Condition -->
+  <section class="category-section fade-in">
+    <h2>Shop</h2>
+    <p class="subheading2">Shop by Category</p>
+    <h3>Skin Conditions</h3>
+
+  
+    <div class="category-cards">
+      <div class="category-card bounce">
+        <div class="image-placeholder"></div>
+        <p class="label">Acne & Blemishes</p>
+        <small>Breakouts, clogged pores, and skin inflammation</small>
+      </div>
+     
+
+
+      <div class="category-card bounce">
+        <div class="image-placeholder"></div>
+        <p class="label">Hyperpigmentation</p>
+        <small>Dark spots, melasma, uneven tone</small>
+      </div>
+
+
+      <div class="category-card bounce">
+        <div class="image-placeholder"></div>
+        <p class="label">Dryness</p>
+        <small>Flaky, tight, and rough texture</small>
+      </div>
+
+
+   
+      <div class="category-card bounce">
+        <div class="image-placeholder"></div>
+        <p class="label">Oily Skin</p>
+        <small>Shiny, greasy, acne-prone skin</small>
+      </div>
+
+
+
+      <div class="category-card bounce">
+        <div class="image-placeholder"></div>
+        <p class="label">Sensitive Skin</p>
+        <small>Redness, irritation, allergic reactions</small>
+      </div>
+
+
+
+      <div class="category-card bounce">
+        <div class="image-placeholder"></div>
+        <p class="label">Aging</p>
+        <small>Fine lines, wrinkles, sagging</small>
+      </div>
+      </a>
+
+      <div class="category-card bounce">
+        <div class="image-placeholder"></div>
+        <p class="label">Others</p>
+        <small>Custom needs & unique skin concerns</small>
+      </div>
+    </div>
+    
+  </section>
+
+  <!-- Skin Types -->
+  <section class="skin-type-section">
+    <h2 class="section-title">Skin Types</h2>
+    <p class="section-subtitle">Shop by Skin Type</p>
+
+    <div class="skin-type-cards">
+      <div class="skin-type-card skin-type-bounce">
+        <div class="skin-type-img">Image</div>
+        <h3 class="skin-type-label">Normal Skin</h3>
+        <p class="skin-type-desc">Balanced, not too oily or dry.</p>
+      </div>
+
+      <div class="skin-type-card skin-type-bounce">
+        <div class="skin-type-img">Image</div>
+        <h3 class="skin-type-label">Oily Skin</h3>
+        <p class="skin-type-desc">Produces excess sebum.</p>
+      </div>
+
+      <div class="skin-type-card skin-type-bounce">
+        <div class="skin-type-img">Image</div>
+        <h3 class="skin-type-label">Dry Skin</h3>
+        <p class="skin-type-desc">Lacks moisture and may feel tight.</p>
+      </div>
+
+      <div class="skin-type-card skin-type-bounce">
+        <div class="skin-type-img">Image</div>
+        <h3 class="skin-type-label">Combination Skin</h3>
+        <p class="skin-type-desc">Mix of oily and dry areas.</p>
+      </div>
+
+      <div class="skin-type-card skin-type-bounce">
+        <div class="skin-type-img">Image</div>
+        <h3 class="skin-type-label">Sensitive Skin</h3>
+        <p class="skin-type-desc">Prone to irritation or redness.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Categories -->
+  <section class="product-categories fade-bounce" id="product">
+    <h2 class="section-title">Skincare Products (Grouped by Category)</h2>
+    <div class="product-card product-bounce">
+      <div class="product-img-placeholder"></div>
+      <h3>By Step in Routine</h3>
+      <ul>
+        <li>• <a href="cleansers.html">Cleansers (Click to view sample)</a></li>
+        <li>• <a href="#">Gel cleansers</a></li>
+        <li>• <a href="#">Foam cleansers</a></li>
+        <li>• <a href="#">Cream/milk cleansers</a></li>
+        <li>• <a href="#">Micellar water</a></li>
+        <li>• <a href="#">Exfoliators</a></li>
+        <li>• <a href="#">Physical scrubs</a></li>
+        <li>• <a href="#">Chemical exfoliants (AHAs, BHAs, PHAs)</a></li>
+        <li>• <a href="#">Toners</a></li>
+        <li>• <a href="#">Hydrating</a></li>
+        <li>• <a href="#">Balancing</a></li>
+        <li>• <a href="#">Exfoliating</a></li>
+        <li>• <a href="#">Serums & Actives</a></li>
+        <li>• <a href="#">Vitamin C</a></li>
+        <li>• <a href="#">Niacinamide</a></li>
+        <li>• <a href="#">Retinol</a></li>
+        <li>• <a href="#">Hyaluronic acid</a></li>
+        <li>• <a href="#">Peptides</a></li>
+        <li><a href="#">Moisturizers</a></li>
+        <li>• <a href="#">Gel</a></li>
+        <li>• <a href="#">Cream</a></li>
+        <li>• <a href="#">Lotion</a></li>
+        <li>• <a href="#">Balm</a></li>
+        <li><a href="#">Sunscreens</a></li>
+        <li>• <a href="#">Physical/mineral</a></li>
+        <li>• <a href="#">Chemical</a></li>
+        <li>• <a href="#">Hybrid</a></li>
+        <li><a href="#">Masks</a></li>
+        <li>• <a href="#">Clay masks</a></li>
+        <li>• <a href="#">Sheet masks</a></li>
+        <li>• <a href="#">Sleeping masks</a></li>
+        <li><a href="#">Treatments & Spot Correctors</a></li>
+        <li>• <a href="#">Dark spot correctors</a></li>
+        <li>• <a href="#">Anti-acne treatments</a></li>
+        <li>• <a href="#">Brightening ampoules</a></li>
+        <li><a href="#">Eye Creams</a></li>
+        <li>• <a href="#">Anti-aging</a></li>
+        <li>• <a href="#">Puffiness</a></li>
+        <li>• <a href="#">Dark circles</a></li>
+        <li><a href="#">Lip Care</a></li>
+        <li>• <a href="#">Scrubs</a></li>
+        <li>• <a href="#">Balms</a></li>
+        <li>• <a href="#">Plumping serums</a></li>
+      </ul>
+      <p class="product-description">
+        Explore products by their step in your routine to build a personalized skincare ritual.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Your Company Name. All rights reserved.</p>
+  </footer>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="spinner"></div>
+  </div>
+
+  <script src="Script/index.js"></script>
+</body>
+</html>

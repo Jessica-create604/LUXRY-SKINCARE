@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="Css/Cheque-Out.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h2>Checkout</h2>
+  <div id="checkout-list"></div>
+<p>Total: ₦<span id="checkout-total">0</span></p>
+
+<button onclick="sendOrder()">Send Order via WhatsApp</button>
+
+
+  <h3>Payment Details</h3>
+  <p>Send payment to this account:</p>
+  <p><strong>Account Number:</strong> <span id="account-number">1234567890</span></p>
+  <p><strong>Bank Name:</strong> <span id="account-number">ZENITH BANK</span></p>
+  <p><strong>Reciever NAME:</strong> <span id="account-number">SHUAIBU JESSICA</span></p>
+  <button onclick="copyAccount()">Copy Account Number</button>
+  <script>
+    
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+const checkoutList = document.getElementById("checkout-list");
+const checkoutTotal = document.getElementById("checkout-total");
+
+let total = 0;
+let orderDetails = "";
+
+cart.forEach(item => {
+  total += item.price;
+  checkoutList.innerHTML += `<div>${item.name} - ₦${item.price.toLocaleString()}</div>`;
+  orderDetails += `${item.name} - ₦${item.price.toLocaleString()}\n`;
+});
+
+checkoutTotal.innerText = total.toLocaleString();
+
+// Send order to WhatsApp
+function sendOrder() {
+  const phoneNumber = "2348058012003"; // Replace with your business WhatsApp number
+  let message = `🛒 New Order:\n\n${orderDetails}\nTOTAL: ₦${total.toLocaleString()}\n\nCustomer has paid via bank transfer.`;
+
+  // Encode and open WhatsApp chat
+  let url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+  window.open(url, "_blank");
+}
+
+function copyAccount() {
+  const account = document.getElementById("account-number").innerText;
+  navigator.clipboard.writeText(account);
+  alert("Account number copied!");
+}
+
+
+  </script>
+</body>
+</html>
